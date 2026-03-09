@@ -1,0 +1,2 @@
+C:\Users\Oscar\Documents\MCUXpressoIDE_24.12.148\PDS\frdmmcxn947_dac_1_basic_cm33_core0\drivers/fsl_clock.h:1489:20:CLOCK_EnableClock	24	static
+../board/hardware_init.c:18:6:BOARD_InitHardware	16	static

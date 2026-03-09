@@ -1,0 +1,3 @@
+C:\Users\Oscar\Documents\MCUXpressoIDE_24.12.148\PDS\frdmmcxn947_dac_1_basic_cm33_core0\drivers/fsl_lpadc.h:1081:20:LPADC_DoSoftwareTrigger	16	static
+../source/adc_app.c:11:6:ADC_App_Init	88	static
+../source/adc_app.c:35:10:ADC_App_Read	24	static

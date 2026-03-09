@@ -1,0 +1,4 @@
+C:\Users\Oscar\Documents\MCUXpressoIDE_24.12.148\PDS\frdmmcxn947_dac_1_basic_cm33_core0\drivers/fsl_gpio.h:404:20:GPIO_PortToggle	16	static
+C:\Users\Oscar\Documents\MCUXpressoIDE_24.12.148\PDS\frdmmcxn947_dac_1_basic_cm33_core0\drivers/fsl_dac.h:393:20:DAC_SetData	16	static
+../source/dac_app.h:14:20:DAC_App_Write	16	static
+../source/main.c:22:5:main	56	static
